@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vane</string>
+
+    <string name="row_favorites">Обране</string>
+
+    <string name="top_bar_network_ethernet">Ethernet</string>
+    <string name="top_bar_network_wifi">Wi-Fi</string>
+    <string name="top_bar_network_offline">Немає мережі</string>
+    <string name="top_bar_inputs">Входи</string>
+    <string name="top_bar_all_apps">Усі додатки</string>
+    <string name="top_bar_settings">Налаштування</string>
+    <string name="top_bar_system_settings">Системні налаштування</string>
+
+    <string name="home_empty_favorites">Закріплених додатків ще немає. Відкрийте «Усі додатки» та затисніть OK на додатку, щоб закріпити його тут.</string>
+    <string name="home_pin_apps_cta">Закріпити додатки</string>
+    <string name="home_empty_custom_row">У цьому рядку ще немає додатків. Затисніть OK на додатку в розділі «Усі додатки», щоб перемістити його сюди.</string>
+    <string name="home_empty_all_apps">Встановлених додатків не знайдено.</string>
+
+    <string name="all_apps_title">Усі додатки</string>
+    <string name="all_apps_hint">Затисніть OK або натисніть Меню для дій із додатком</string>
+
+    <plurals name="app_count">
+        <item quantity="one">%1$d додаток</item>
+        <item quantity="few">%1$d додатки</item>
+        <item quantity="many">%1$d додатків</item>
+        <item quantity="other">%1$d додатків</item>
+    </plurals>
+
+    <string name="action_pin">Закріпити в Обраному</string>
+    <string name="action_unpin">Відкріпити з Обраного</string>
+    <string name="action_reorder">Змінити порядок</string>
+    <string name="action_move_to_row">Перемістити в рядок</string>
+    <string name="reorder_hint">Стрілки для переміщення • OK або Назад для завершення</string>
+    <string name="action_hide_app">Приховати додаток</string>
+    <string name="action_app_info">Про додаток</string>
+    <string name="action_uninstall">Видалити</string>
+    <string name="action_cancel">Скасувати</string>
+    <string name="action_save">Зберегти</string>
+    <string name="action_back">Назад</string>
+
+    <string name="move_to_row_title">Перемістити в рядок</string>
+    <string name="move_to_row_empty">Інших рядків немає. Створіть рядок у налаштуваннях.</string>
+
+    <string name="hdmi_dialog_title">Входи ТБ</string>
+    <string name="hdmi_dialog_empty">Зовнішніх входів не знайдено.</string>
+    <string name="hdmi_input_fallback_name">Вхід %1$s</string>
+
+    <string name="settings_title">Налаштування</string>
+    <string name="settings_section_rows">Рядки</string>
+    <string name="settings_section_hidden">Приховані додатки</string>
+    <string name="settings_section_appearance">Вигляд</string>
+    <string name="settings_section_backup">Резервна копія</string>
+
+    <string name="rows_title">Керування рядками</string>
+    <string name="rows_subtitle">Створюйте, перейменовуйте, змінюйте порядок і видаляйте рядки головного екрана.</string>
+    <string name="rows_add_button">Додати рядок</string>
+    <string name="rows_dialog_create_title">Новий рядок</string>
+    <string name="rows_dialog_rename_title">Перейменувати рядок</string>
+    <string name="rows_dialog_name_hint">Назва рядка</string>
+    <string name="rows_action_rename">Перейменувати</string>
+    <string name="rows_action_move_up">Вгору</string>
+    <string name="rows_action_move_down">Вниз</string>
+    <string name="rows_action_delete">Видалити</string>
+    <string name="rows_badge_default">Стандартний</string>
+
+    <string name="hidden_title">Приховані додатки</string>
+    <string name="hidden_subtitle">Приховані додатки не показуються на головному екрані та в розділі «Усі додатки».</string>
+    <string name="hidden_empty">Прихованих додатків немає.</string>
+    <string name="hidden_action_unhide">Показати</string>
+
+    <string name="appearance_title">Вигляд</string>
+    <string name="appearance_subtitle">Налаштуйте розмір плиток і фонові шпалери.</string>
+    <string name="appearance_tile_size_label">Розмір плиток</string>
+    <string name="tile_size_compact">Компактний</string>
+    <string name="tile_size_medium">Середній</string>
+    <string name="tile_size_large">Великий</string>
+    <string name="appearance_wallpaper_label">Фонові шпалери</string>
+    <string name="appearance_wallpaper_set">Встановлено власні шпалери</string>
+    <string name="appearance_wallpaper_none">Темний фон за замовчуванням</string>
+    <string name="appearance_wallpaper_pick">Вибрати зображення</string>
+    <string name="appearance_wallpaper_clear">Очистити шпалери</string>
+    <string name="appearance_dim_label">Затемнення фону</string>
+    <string name="appearance_dim_value">%1$d%%</string>
+    <string name="appearance_dim_decrease">Зменшити затемнення</string>
+    <string name="appearance_dim_increase">Збільшити затемнення</string>
+    <string name="appearance_dim_hint">Використовуйте «Ліворуч» і «Праворуч» для регулювання затемнення</string>
+
+    <string name="backup_title">Резервна копія та відновлення</string>
+    <string name="backup_subtitle">Експортуйте або імпортуйте макет і налаштування лаунчера у файлі JSON.</string>
+    <string name="backup_export_button">Експортувати налаштування</string>
+    <string name="backup_import_button">Імпортувати налаштування</string>
+    <string name="backup_export_filename">vane-config.json</string>
+    <string name="backup_status_export_success">Налаштування експортовано.</string>
+    <string name="backup_status_export_error">Не вдалося експортувати налаштування.</string>
+    <string name="backup_status_import_success">Налаштування імпортовано.</string>
+    <string name="backup_status_import_error">Неприпустимий або нечитабельний файл налаштувань.</string>
+
+    <string name="wallpaper_status_set">Шпалери оновлено.</string>
+    <string name="wallpaper_status_cleared">Шпалери очищено.</string>
+    <string name="wallpaper_status_error">Не вдалося завантажити вибране зображення.</string>
+    <string name="launch_app_error">Не вдалося запустити додаток.</string>
+    <string name="hdmi_switch_error">Не вдалося перемкнути на вибраний вхід.</string>
+</resources>

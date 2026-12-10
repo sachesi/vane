@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vane</string>
+
+    <string name="row_favorites">Избранное</string>
+
+    <string name="top_bar_network_ethernet">Ethernet</string>
+    <string name="top_bar_network_wifi">Wi-Fi</string>
+    <string name="top_bar_network_offline">Нет сети</string>
+    <string name="top_bar_inputs">Входы</string>
+    <string name="top_bar_all_apps">Все приложения</string>
+    <string name="top_bar_settings">Настройки</string>
+    <string name="top_bar_system_settings">Системные настройки</string>
+
+    <string name="home_empty_favorites">Закрепленных приложений пока нет. Откройте «Все приложения» и удерживайте OK на приложении, чтобы закрепить его здесь.</string>
+    <string name="home_pin_apps_cta">Закрепить приложения</string>
+    <string name="home_empty_custom_row">В этой строке пока нет приложений. Удерживайте OK на приложении в разделе «Все приложения», чтобы переместить его сюда.</string>
+    <string name="home_empty_all_apps">Установленные приложения не найдены.</string>
+
+    <string name="all_apps_title">Все приложения</string>
+    <string name="all_apps_hint">Удерживайте OK или нажмите Меню для действий с приложением</string>
+
+    <plurals name="app_count">
+        <item quantity="one">%1$d приложение</item>
+        <item quantity="few">%1$d приложения</item>
+        <item quantity="many">%1$d приложений</item>
+        <item quantity="other">%1$d приложений</item>
+    </plurals>
+
+    <string name="action_pin">Закрепить в Избранном</string>
+    <string name="action_unpin">Открепить из Избранного</string>
+    <string name="action_reorder">Изменить порядок</string>
+    <string name="action_move_to_row">Переместить в строку</string>
+    <string name="reorder_hint">Стрелки для перемещения • OK или Назад для завершения</string>
+    <string name="action_hide_app">Скрыть приложение</string>
+    <string name="action_app_info">О приложении</string>
+    <string name="action_uninstall">Удалить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_back">Назад</string>
+
+    <string name="move_to_row_title">Переместить в строку</string>
+    <string name="move_to_row_empty">Других строк нет. Создайте строку в настройках.</string>
+
+    <string name="hdmi_dialog_title">Входы ТВ</string>
+    <string name="hdmi_dialog_empty">Внешние входы не найдены.</string>
+    <string name="hdmi_input_fallback_name">Вход %1$s</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="settings_section_rows">Строки</string>
+    <string name="settings_section_hidden">Скрытые приложения</string>
+    <string name="settings_section_appearance">Внешний вид</string>
+    <string name="settings_section_backup">Резервная копия</string>
+
+    <string name="rows_title">Управление строками</string>
+    <string name="rows_subtitle">Создавайте, переименовывайте, меняйте порядок и удаляйте строки главного экрана.</string>
+    <string name="rows_add_button">Добавить строку</string>
+    <string name="rows_dialog_create_title">Новая строка</string>
+    <string name="rows_dialog_rename_title">Переименовать строку</string>
+    <string name="rows_dialog_name_hint">Название строки</string>
+    <string name="rows_action_rename">Переименовать</string>
+    <string name="rows_action_move_up">Вверх</string>
+    <string name="rows_action_move_down">Вниз</string>
+    <string name="rows_action_delete">Удалить</string>
+    <string name="rows_badge_default">По умолчанию</string>
+
+    <string name="hidden_title">Скрытые приложения</string>
+    <string name="hidden_subtitle">Скрытые приложения не отображаются на главном экране и в разделе «Все приложения».</string>
+    <string name="hidden_empty">Скрытых приложений нет.</string>
+    <string name="hidden_action_unhide">Показать</string>
+
+    <string name="appearance_title">Внешний вид</string>
+    <string name="appearance_subtitle">Настройте размер плиток и фоновые обои.</string>
+    <string name="appearance_tile_size_label">Размер плиток</string>
+    <string name="tile_size_compact">Компактный</string>
+    <string name="tile_size_medium">Средний</string>
+    <string name="tile_size_large">Крупный</string>
+    <string name="appearance_wallpaper_label">Фоновые обои</string>
+    <string name="appearance_wallpaper_set">Установлены свои обои</string>
+    <string name="appearance_wallpaper_none">Темный фон по умолчанию</string>
+    <string name="appearance_wallpaper_pick">Выбрать изображение</string>
+    <string name="appearance_wallpaper_clear">Сбросить обои</string>
+    <string name="appearance_dim_label">Затемнение фона</string>
+    <string name="appearance_dim_value">%1$d%%</string>
+    <string name="appearance_dim_decrease">Уменьшить затемнение</string>
+    <string name="appearance_dim_increase">Увеличить затемнение</string>
+    <string name="appearance_dim_hint">Используйте «Влево» и «Вправо» для регулировки затемнения</string>
+
+    <string name="backup_title">Резервная копия и восстановление</string>
+    <string name="backup_subtitle">Экспортируйте или импортируйте макет и настройки лаунчера в файле JSON.</string>
+    <string name="backup_export_button">Экспортировать настройки</string>
+    <string name="backup_import_button">Импортировать настройки</string>
+    <string name="backup_export_filename">vane-config.json</string>
+    <string name="backup_status_export_success">Настройки экспортированы.</string>
+    <string name="backup_status_export_error">Не удалось экспортировать настройки.</string>
+    <string name="backup_status_import_success">Настройки импортированы.</string>
+    <string name="backup_status_import_error">Некорректный или нечитаемый файл настроек.</string>
+
+    <string name="wallpaper_status_set">Обои обновлены.</string>
+    <string name="wallpaper_status_cleared">Обои сброшены.</string>
+    <string name="wallpaper_status_error">Не удалось загрузить выбранное изображение.</string>
+    <string name="launch_app_error">Не удалось запустить приложение.</string>
+    <string name="hdmi_switch_error">Не удалось переключиться на выбранный вход.</string>
+</resources>

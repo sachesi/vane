@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vane</string>
+
+    <string name="row_favorites">Favorites</string>
+
+    <string name="top_bar_network_ethernet">Ethernet</string>
+    <string name="top_bar_network_wifi">Wi-Fi</string>
+    <string name="top_bar_network_offline">Offline</string>
+    <string name="top_bar_inputs">Inputs</string>
+    <string name="top_bar_all_apps">All Apps</string>
+    <string name="top_bar_settings">Settings</string>
+    <string name="top_bar_system_settings">System Settings</string>
+
+    <string name="home_empty_favorites">No pinned apps yet. Open All Apps and long-press an app to pin it here.</string>
+    <string name="home_pin_apps_cta">Pin Apps</string>
+    <string name="home_empty_custom_row">No apps in this row yet. Long-press an app in All Apps to move it here.</string>
+    <string name="home_empty_all_apps">No installed apps found.</string>
+
+    <string name="all_apps_title">All Apps</string>
+    <string name="all_apps_hint">Long-press OK or press Menu for app actions</string>
+
+    <plurals name="app_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+
+    <string name="action_pin">Pin to Favorites</string>
+    <string name="action_unpin">Unpin from Favorites</string>
+    <string name="action_reorder">Reorder</string>
+    <string name="action_move_to_row">Move to Row</string>
+    <string name="reorder_hint">Use arrows to move • Press OK or Back when done</string>
+    <string name="action_hide_app">Hide App</string>
+    <string name="action_app_info">App Info</string>
+    <string name="action_uninstall">Uninstall</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_back">Back</string>
+
+    <string name="move_to_row_title">Move to Row</string>
+    <string name="move_to_row_empty">No other rows available. Create one in Settings.</string>
+
+    <string name="hdmi_dialog_title">TV Inputs</string>
+    <string name="hdmi_dialog_empty">No external inputs available.</string>
+    <string name="hdmi_input_fallback_name">Input %1$s</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_rows">Rows</string>
+    <string name="settings_section_hidden">Hidden Apps</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_backup">Backup &amp; Restore</string>
+
+    <string name="rows_title">Row Manager</string>
+    <string name="rows_subtitle">Create, rename, reorder, and delete home screen rows.</string>
+    <string name="rows_add_button">Add Row</string>
+    <string name="rows_dialog_create_title">New Row</string>
+    <string name="rows_dialog_rename_title">Rename Row</string>
+    <string name="rows_dialog_name_hint">Row name</string>
+    <string name="rows_action_rename">Rename</string>
+    <string name="rows_action_move_up">Move Up</string>
+    <string name="rows_action_move_down">Move Down</string>
+    <string name="rows_action_delete">Delete</string>
+    <string name="rows_badge_default">Default</string>
+
+    <string name="hidden_title">Hidden Apps</string>
+    <string name="hidden_subtitle">Hidden apps do not appear on the home screen or in All Apps.</string>
+    <string name="hidden_empty">No hidden apps.</string>
+    <string name="hidden_action_unhide">Unhide</string>
+
+    <string name="appearance_title">Appearance</string>
+    <string name="appearance_subtitle">Customize tile dimensions and background wallpaper.</string>
+    <string name="appearance_tile_size_label">Tile Size</string>
+    <string name="tile_size_compact">Compact</string>
+    <string name="tile_size_medium">Medium</string>
+    <string name="tile_size_large">Large</string>
+    <string name="appearance_wallpaper_label">Background Wallpaper</string>
+    <string name="appearance_wallpaper_set">Custom wallpaper active</string>
+    <string name="appearance_wallpaper_none">Default dark backdrop</string>
+    <string name="appearance_wallpaper_pick">Choose Image</string>
+    <string name="appearance_wallpaper_clear">Clear Wallpaper</string>
+    <string name="appearance_dim_label">Background Dim</string>
+    <string name="appearance_dim_value">%1$d%%</string>
+    <string name="appearance_dim_decrease">Decrease dim</string>
+    <string name="appearance_dim_increase">Increase dim</string>
+    <string name="appearance_dim_hint">Use Left and Right to adjust background darkness</string>
+
+    <string name="backup_title">Backup &amp; Restore</string>
+    <string name="backup_subtitle">Export or import your full launcher layout and preferences as a JSON file.</string>
+    <string name="backup_export_button">Export Configuration</string>
+    <string name="backup_import_button">Import Configuration</string>
+    <string name="backup_export_filename">vane-config.json</string>
+    <string name="backup_status_export_success">Configuration exported.</string>
+    <string name="backup_status_export_error">Failed to export configuration.</string>
+    <string name="backup_status_import_success">Configuration imported.</string>
+    <string name="backup_status_import_error">Invalid or unreadable configuration file.</string>
+
+    <string name="wallpaper_status_set">Wallpaper updated.</string>
+    <string name="wallpaper_status_cleared">Wallpaper cleared.</string>
+    <string name="wallpaper_status_error">Could not load selected image.</string>
+    <string name="launch_app_error">Could not launch app.</string>
+    <string name="hdmi_switch_error">Could not switch to selected input.</string>
+</resources>
