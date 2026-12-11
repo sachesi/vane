@@ -38,8 +38,8 @@ Download `vane-<version>.apk` and `vane-<version>.apk.sha256` from the
 sideload over ADB:
 
 ```sh
-sha256sum -c vane-1.0.0.apk.sha256
-adb install vane-1.0.0.apk
+sha256sum -c vane-1.1.0.apk.sha256
+adb install vane-1.1.0.apk
 ```
 
 To make Vane the default home launcher over ADB:

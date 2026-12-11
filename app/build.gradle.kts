@@ -12,8 +12,8 @@ android {
         applicationId = "dev.vane.launcher"
         minSdk = 26
         targetSdk = 35
-        versionCode = (findProperty("vane.versionCode") as String?)?.toInt() ?: 1
-        versionName = (findProperty("vane.versionName") as String?) ?: "1.0.0"
+        versionCode = (findProperty("vane.versionCode") as String?)?.toInt() ?: 5
+        versionName = (findProperty("vane.versionName") as String?) ?: "1.1.0"
     }
 
     buildTypes {
