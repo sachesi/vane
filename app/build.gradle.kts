@@ -12,12 +12,13 @@ android {
         applicationId = "dev.vane.launcher"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = (findProperty("vane.versionCode") as String?)?.toInt() ?: 1
+        versionName = (findProperty("vane.versionName") as String?) ?: "1.0.0"
     }
 
     buildTypes {
         release {
+            // Left unsigned here; `just apk-release` zipaligns, signs, and verifies the APK.
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(
