@@ -33,6 +33,7 @@ enum class SettingsSection {
     HIDDEN_APPS,
     APPEARANCE,
     BACKUP,
+    ABOUT,
 }
 
 enum class StatusMessage {

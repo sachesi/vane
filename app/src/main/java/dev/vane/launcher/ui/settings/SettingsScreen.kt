@@ -17,8 +17,10 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -165,6 +167,7 @@ fun SettingsScreen(
                         onExportConfig = onExportConfig,
                         onImportConfig = onImportConfig,
                     )
+                    SettingsSection.ABOUT -> AboutPane()
                 }
             }
         }
@@ -206,8 +209,9 @@ private fun SettingsSidebar(
     Column(
         modifier = Modifier
             .width(250.dp)
-            .fillMaxHeight(),
-        verticalArrangement = Arrangement.spacedBy(8.dp),
+            .fillMaxHeight()
+            .verticalScroll(rememberScrollState()),
+        verticalArrangement = Arrangement.spacedBy(4.dp),
     ) {
         Button(
             onClick = onClose,
@@ -237,13 +241,13 @@ private fun SettingsSidebar(
             )
         }
 
-        Spacer(modifier = Modifier.height(10.dp))
+        Spacer(modifier = Modifier.height(4.dp))
 
         Text(
             text = stringResource(R.string.settings_title),
             style = MaterialTheme.typography.headlineMedium,
             color = VaneColors.TextPrimary,
-            modifier = Modifier.padding(bottom = 10.dp),
+            modifier = Modifier.padding(bottom = 4.dp),
         )
 
         SidebarNavItem(
@@ -271,10 +275,16 @@ private fun SettingsSidebar(
             selected = activeSection == SettingsSection.BACKUP,
             onClick = { onSelectSection(SettingsSection.BACKUP) },
         )
+        SidebarNavItem(
+            label = stringResource(R.string.settings_section_about),
+            iconRes = R.drawable.ic_info,
+            selected = activeSection == SettingsSection.ABOUT,
+            onClick = { onSelectSection(SettingsSection.ABOUT) },
+        )
 
         Box(
             modifier = Modifier
-                .padding(vertical = 8.dp)
+                .padding(vertical = 4.dp)
                 .fillMaxWidth()
                 .height(1.dp)
                 .background(VaneColors.HairlineBorder),

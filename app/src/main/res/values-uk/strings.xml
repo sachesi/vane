@@ -51,6 +51,7 @@
     <string name="settings_section_hidden">Приховані додатки</string>
     <string name="settings_section_appearance">Вигляд</string>
     <string name="settings_section_backup">Резервна копія</string>
+    <string name="settings_section_about">Про Vane</string>
 
     <string name="rows_title">Керування рядками</string>
     <string name="rows_subtitle">Створюйте, перейменовуйте, змінюйте порядок і видаляйте рядки головного екрана.</string>
@@ -95,6 +96,13 @@
     <string name="backup_status_export_error">Не вдалося експортувати налаштування.</string>
     <string name="backup_status_import_success">Налаштування імпортовано.</string>
     <string name="backup_status_import_error">Неприпустимий або нечитабельний файл налаштувань.</string>
+
+    <string name="about_subtitle">Мінімалістичний офлайн-лаунчер для Android TV.</string>
+    <string name="about_version_label">Версія</string>
+    <string name="about_license_label">Ліцензія</string>
+    <string name="about_privacy_label">Мережа</string>
+    <string name="about_privacy_value">Лише офлайн (без доступу до інтернету)</string>
+    <string name="about_source_label">Вихідний код</string>
 
     <string name="wallpaper_status_set">Шпалери оновлено.</string>
     <string name="wallpaper_status_cleared">Шпалери очищено.</string>
