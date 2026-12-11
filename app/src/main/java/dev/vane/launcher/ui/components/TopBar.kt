@@ -71,24 +71,6 @@ fun TopBar(
             horizontalArrangement = Arrangement.spacedBy(6.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-                modifier = Modifier.padding(end = 18.dp),
-            ) {
-                Icon(
-                    painter = painterResource(R.drawable.ic_launcher_foreground),
-                    contentDescription = null,
-                    tint = VaneColors.Accent,
-                    modifier = Modifier.size(26.dp),
-                )
-                Text(
-                    text = stringResource(R.string.app_name),
-                    style = MaterialTheme.typography.titleLarge,
-                    color = VaneColors.TextPrimary.copy(alpha = 0.88f),
-                )
-            }
-
             if (systemStatus.hdmiInputs.isNotEmpty()) {
                 TopBarGhostButton(
                     iconRes = R.drawable.ic_input,
